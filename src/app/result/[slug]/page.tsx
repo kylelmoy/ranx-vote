@@ -19,12 +19,12 @@ export default async function Result({
           </Heading>
         </Row>
 
-        <Row maxWidth={24} style={{ justifyContent: "start" }} paddingY="m">
+        <Row maxWidth={36} style={{ justifyContent: "start" }} paddingY="m">
           <Button prefixIcon="chevronLeft" variant="secondary" size="s" href="/">
             home
           </Button>
         </Row>
-        <Row maxWidth={24}>
+        <Row maxWidth={36}>
           <ResultsPage ballotId={slugPath} />
         </Row>
       </Column>

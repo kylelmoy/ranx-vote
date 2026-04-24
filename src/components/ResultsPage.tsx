@@ -29,6 +29,7 @@ import {
   Badge,
 } from "@once-ui-system/core";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { VoterRankingsTable } from "@/components/VoterRankingsTable";
 
 interface BallotProps {
   ballotId?: string;
@@ -38,7 +39,6 @@ export default function ResultsPage({ ballotId }: BallotProps) {
   const [loading, setLoading] = useState(true);
   const [data, setData] = useState<ResponseQueryResult | null>(null);
   const [results, setResults] = useState<InstantRunoffResult | null>(null);
-
   useEffect(() => {
     if (!ballotId) {
       return;
@@ -296,6 +296,7 @@ export default function ResultsPage({ ballotId }: BallotProps) {
           </Column>
         ))}
       </Column>
+      <VoterRankingsTable options={ballot.options} responses={data?.responses ?? []} />
     </Column>
   );
 }
