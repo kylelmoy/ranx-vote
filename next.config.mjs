@@ -11,6 +11,16 @@ const nextConfig = {
         hostname: "cdn.myanimelist.net",
         pathname: "**",
       },
+      {
+        protocol: "https",
+        hostname: "myanimelist.net",
+        pathname: "**",
+      },
+      {
+        protocol: "https",
+        hostname: "anishelf-images.s3.us-west-2.amazonaws.com",
+        pathname: "**",
+      },
     ],
   },
 };
